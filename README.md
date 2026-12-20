@@ -65,7 +65,7 @@ Locale-specific formats are detected but not converted.
 ## FAQ
 
 **What about very large inputs?**
-It streams digests where the format allows, so memory stays roughly flat.
+It reads the whole file into memory, then checks one digest at a time.
 
 **Why not use a bigger library?**
 Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
